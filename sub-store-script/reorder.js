@@ -42,7 +42,7 @@ function operator(proxies) {
     ruleStrings.forEach(str => {
         const subRules = str.split(',').map(s => s.trim()).filter(Boolean);
         subRules.forEach(rule => {
-            const parts = rule.split(/,|，/).map(s => {
+            const parts = rule.split(/\,|，/).map(s => {
                 let cleaned = s.trim();
                 if ((cleaned.startsWith('"') && cleaned.endsWith('"')) || (cleaned.startsWith("'") && cleaned.endsWith("'"))) {
                     cleaned = cleaned.slice(1, -1).trim();
