@@ -25,11 +25,6 @@ const allowed = Boolean(
   allowedUAs.some(keyword => requestUA.includes(keyword))
 );
 
-// Debug 調試內容
-const debugText = debug
-  ? `#ua: ${requestUA}\n`
-  : '';
-
 // 拒絕請求
 if (!allowed) {
   $options._res = {
@@ -42,8 +37,7 @@ if (!allowed) {
   $res.body = '';
 }
 
-// 在文本最頂部添加 Debug 內容
+// Debug：在 $content 文本最頂部添加 UA
 if (debug) {
-  $content = debugText + ($content ?? '');
-  $res.body = debugText + ($res.body ?? '');
+  $content = `#ua: ${requestUA}\n${$content ?? ''}`;
 }
