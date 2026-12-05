@@ -2,7 +2,7 @@
 const uaArgument = $arguments?.ua;
 
 // 獲取 debug 參數
-const debug = $arguments?.debug === '1';
+const debug = String($arguments?.debug) === '1';
 
 // 獲取請求信息
 const { headers = {} } = $options?._req || {};
@@ -27,17 +27,11 @@ const allowed = Boolean(
 
 // 拒絕請求
 if (!allowed) {
-  $options._res = {
-    ...($options._res || {}),
-    status: 404
-  };
-
-  // 清空響應內容
-  $content = '';
+  $res.status = 404;
   $res.body = '';
 }
 
-// Debug：在 $content 文本最頂部添加 UA
+// Debug：在響應正文最頂部添加 UA
 if (debug) {
-  $content = `#ua: ${requestUA}\n${$content ?? ''}`;
+  $res.body = `#ua: ${requestUA}\n${String($res.body ?? '')}`;
 }
