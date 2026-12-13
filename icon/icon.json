@@ -1,7 +1,10 @@
 {
-  "name": "Qure mini",
+  "name": "Ztins",
   "icons": [
-    { "name": "Direct.png", "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Direct.png" }
+    { "name": "Google.png", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Google.png" },
+    { "name": "Google Drive.png", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Google_Drive.png" },
+    { "name": "Meta.png", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Meta.png" },
+    { "name": "Clash Verge.png", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Clash_Verge.png" }
   ],
-  "description": "Q"
+  "description": "Ztins' icon library"
 }
