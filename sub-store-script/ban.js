@@ -13,6 +13,11 @@ function operator(proxies = [], targetPlatform, context) {
       .find(([key]) => key.toLowerCase() === 'user-agent')?.[1] || ''
   ).trim();
 
+  // Debug 日誌輸出
+  if (String($arguments.debug || '') === '1') {
+    console.log('請求UA：' + requestUA);
+  }
+
   // 區分大小寫的關鍵字包含匹配
   const isAllowed = allowedUAs.some(keyword =>
     requestUA.includes(keyword)
