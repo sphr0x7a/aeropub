@@ -1,7 +1,7 @@
 {
-  "name":"Qure mini",
-  "icons":[
-    {"name":"Direct.png","url":"https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Direct.png"}
+  "name": "Qure mini",
+  "icons": [
+    { "name": "Direct.png", "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Direct.png" }
   ],
-  "description":"Q"
+  "description": "Q"
 }
