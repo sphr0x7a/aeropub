@@ -4,7 +4,7 @@
     { "name": "Google", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Google.png" },
     { "name": "Google Drive", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Google_Drive.png" },
     { "name": "Meta", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Meta.png" },
-    { "name": "Clash Verge", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/Clash_Verge.png" }
+    { "name": "Clash Verge", "url": "https://cdn.jsdelivr.net/gh/sphr0x7a/aeropub/icon/clash-verge.png" }
   ],
   "description": "Ztins' icon library"
 }
